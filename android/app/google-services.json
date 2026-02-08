@@ -1,0 +1,54 @@
+{
+  "project_info": {
+    "project_number": "236011229381",
+    "project_id": "prometheus-mobile-monitor",
+    "storage_bucket": "prometheus-mobile-monitor.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:236011229381:android:4cb67628a33a1119be20ac",
+        "android_client_info": {
+          "package_name": "com.example.prometheus_mobile_monitor"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "236011229381-i77epjp9na37kpbkj9ue1lhai041m8nh.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.example.prometheus_mobile_monitor",
+            "certificate_hash": "ef3aeda608f5291677970fe3e1ee3e451583a9ef"
+          }
+        },
+        {
+          "client_id": "236011229381-lnnknj7d3t43dlvbrkso4ejbhsl3reth.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBR3fO4h3vR8zbXthLw7Lm4_TvsauMI7mU"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "236011229381-lnnknj7d3t43dlvbrkso4ejbhsl3reth.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "236011229381-dqjlklifrdmjuapa6098vkv83r2e1375.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.example.prometheusMobileMonitor"
+              }
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
